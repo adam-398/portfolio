@@ -53,9 +53,9 @@ const en = {
   "index.mobileapps.waymark.tech": "Kotlin, Jetpack Compose, Supabase, MapLibre, Room",
   "index.mobileapps.waymark.imagealt":
     "Waymark showing a topographic map of Sarek with a hiking route and saved pins",
-  "index.mobileapps.woodworking.title": "Woodworking Helper",
+  "index.mobileapps.woodworking.title": "Five Cut",
   "index.mobileapps.woodworking.description": "Five-cut method calculator for crosscut sleds.",
-  "index.mobileapps.woodworking.status": "Live on Google Play",
+  "index.mobileapps.woodworking.status": "Coming soon to Google Play",
   "index.mobileapps.woodworking.tech": "Kotlin, Jetpack Compose",
   "index.mobileapps.woodworking.imagealt":
     "Woodworking Helper showing the five-cut method calculator with a fence adjustment result",
@@ -99,7 +99,7 @@ const en = {
   "projects.waymark.desc1": `Waymark is a Sweden-focused hiking app for planning and saving your trips. Add routes, cabins (stugor), wind shelters (vindskydd), camping spots and fishing locations, and keep them with you offline, with maps that work without signal.`,
   "projects.waymark.desc2": `It’s built with Kotlin and Jetpack Compose, with Supabase and PostGIS for accounts and geospatial data, and Room for offline storage on the phone. MapLibre powers the maps, using tiles from Lantmäteriet, and Resend handles email.`,
   "projects.woodworking.status": "Coming soon to Google Play",
-  "projects.woodworking.title": "Woodworking Helper",
+  "projects.woodworking.title": "Five Cut",
   "projects.woodworking.alt":
     "Woodworking Helper app showing a calculator for the five-cut method to square up a table saw's crosscut sled.",
   "projects.woodworking.desc1": `Not all apps are complex, and some solve a single problem. Woodworking Helper works out exactly how far to adjust your crosscut sled’s fence using the five-cut method. It’s a small app, but it saves time, solves a real problem, and handles quick imperial to metric conversions too.`,
@@ -166,7 +166,7 @@ const sv: Record<UIKey, string> = {
   "index.mobileapps.waymark.tech": "Kotlin, Jetpack Compose, Supabase, MapLibre, Room",
   "index.mobileapps.waymark.imagealt":
     "Waymark som visar en topografisk karta över Sarek med en vandringsrutt och sparade nålar",
-  "index.mobileapps.woodworking.title": "Woodworking Helper",
+  "index.mobileapps.woodworking.title": "Five Cut",
   "index.mobileapps.woodworking.description": "Kalkylator för femsnittsmetoden för kapslädar.",
   "index.mobileapps.woodworking.status": "Finns på Google Play",
   "index.mobileapps.woodworking.tech": "Kotlin, Jetpack Compose",
@@ -213,7 +213,7 @@ const sv: Record<UIKey, string> = {
   "projects.waymark.desc1": `Waymark är en Sverigefokuserad vandringsapp för att planera och spara dina turer. Lägg till rutter, stugor, vindskydd, tältplatser och fiskeställen, och ha dem med dig offline, med kartor som fungerar utan mobilsignal.`,
   "projects.waymark.desc2": `Den är byggd med Kotlin och Jetpack Compose, med Supabase och PostGIS för konton och geodata, samt Room för offlinelagring på telefonen. MapLibre driver kartorna med kartdata från Lantmäteriet, och Resend hanterar e-post.`,
   "projects.woodworking.status": "Kommer snart till Google Play",
-  "projects.woodworking.title": "Woodworking Helper",
+  "projects.woodworking.title": "Five Cut",
   "projects.woodworking.alt":
     "Woodworking Helper-appen som visar en kalkylator för femsnittsmetoden för att justera en kapsläde till bordsågen.",
   "projects.woodworking.desc1": `Alla appar är inte komplexa, och vissa löser ett enda problem. Woodworking Helper räknar ut exakt hur mycket du behöver justera kapslädens anhåll med femsnittsmetoden. Det är en liten app, men den sparar tid, löser ett verkligt problem och sköter dessutom snabba omvandlingar mellan tum och millimeter.`,
