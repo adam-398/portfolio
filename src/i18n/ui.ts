@@ -55,7 +55,7 @@ const en = {
     "Waymark showing a topographic map of Sarek with a hiking route and saved pins",
   "index.mobileapps.woodworking.title": "Woodworking Helper",
   "index.mobileapps.woodworking.description": "Five-cut method calculator for crosscut sleds.",
-  "index.mobileapps.woodworking.status": "Coming soon",
+  "index.mobileapps.woodworking.status": "Live on Google Play",
   "index.mobileapps.woodworking.tech": "Kotlin, Jetpack Compose",
   "index.mobileapps.woodworking.imagealt":
     "Woodworking Helper showing the five-cut method calculator with a fence adjustment result",
@@ -168,7 +168,7 @@ const sv: Record<UIKey, string> = {
     "Waymark som visar en topografisk karta över Sarek med en vandringsrutt och sparade nålar",
   "index.mobileapps.woodworking.title": "Woodworking Helper",
   "index.mobileapps.woodworking.description": "Kalkylator för femsnittsmetoden för kapslädar.",
-  "index.mobileapps.woodworking.status": "Kommer snart",
+  "index.mobileapps.woodworking.status": "Finns på Google Play",
   "index.mobileapps.woodworking.tech": "Kotlin, Jetpack Compose",
   "index.mobileapps.woodworking.imagealt":
     "Woodworking Helper som visar kalkylatorn för femsnittsmetoden med ett beräknat justeringsmått för anhållet",
