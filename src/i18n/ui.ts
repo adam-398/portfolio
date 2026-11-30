@@ -11,10 +11,10 @@ const en = {
   "meta.description": "Mobile apps and web tools built in northern Sweden",
   "nav.contact": "Contact",
   "thanks.title": "Thank you for your message!",
-  "thanks.text": `I'll get back to you as soon as possible. In the meantime, feel free to check out my`,
+  "thanks.text": `I’ll get back to you as soon as possible. In the meantime, feel free to check out my`,
   "thanks.link": "projects",
   "about.title": "About",
-  "about.intro1": `I’m a software developer in northern Sweden, open to developer roles in Norrbotten and remotely. I’ve just finished a BSc in Computing and IT with the Open University (results due December 2026), and I’ve shipped five mobile apps along the way, one of them live on Google Play. I build native Android apps in Kotlin and Jetpack Compose, and I’m currently building web tools in React and TypeScript.`,
+  "about.intro1": `I’m a software developer in northern Sweden, open to developer roles in Norrbotten and remotely. I’ve just finished a BSc in Computing and IT with the Open University (results due December 2026), and I’ve shipped five mobile apps along the way, two of them live on Google Play. I build native Android apps in Kotlin and Jetpack Compose, and I’m currently building web tools in React and TypeScript.`,
   "about.intro2": `Before software, I spent over ten years in hospitality, from hostels and cafés abroad to seven years running my own café in Cambridge. That’s where I learned what small businesses actually need from software, and how much a bad tool costs when you’re relying on it every day. It’s why I build things that are simple and dependable, and why most of my apps work offline.`,
   "about.intro3": `I can work in English or Swedish. Away from the keyboard I’m usually in the workshop, building computers, or out in the mountains as often as the weather allows, which is where Trail Weight and Waymark come in handy. I also take on the occasional freelance project.`,
   "about.skills.title": "Skills",
@@ -55,10 +55,10 @@ const en = {
     "Waymark showing a topographic map of Sarek with a hiking route and saved pins",
   "index.mobileapps.woodworking.title": "Five Cut",
   "index.mobileapps.woodworking.description": "Five-cut method calculator for crosscut sleds.",
-  "index.mobileapps.woodworking.status": "Coming soon to Google Play",
+  "index.mobileapps.woodworking.status": "Live on Google Play",
   "index.mobileapps.woodworking.tech": "Kotlin, Jetpack Compose",
   "index.mobileapps.woodworking.imagealt":
-    "Woodworking Helper showing the five-cut method calculator with a fence adjustment result",
+    "Five Cut showing the five-cut method calculator with a fence adjustment result",
   "index.aboutme.alttext": "Adam at the start of a hike",
   "index.aboutme.title": "About me",
   "index.aboutme.description": `I spent over a decade in hospitality, including seven years running my own café in Cambridge, before retraining with the Open University. Now I build apps and web tools from northern Sweden, for small businesses and for the things I love, like hiking and woodworking.`,
@@ -69,7 +69,7 @@ const en = {
   "projects.meta.title": "Projects | Adam Hodges",
   "projects.meta.description": "Apps and tools I’ve built, from stocktaking to hiking.",
   "projects.title": "Projects",
-  "projects.subtitle": "Apps and tools I've built, from stocktaking to hiking.",
+  "projects.subtitle": "Apps and tools I’ve built, from stocktaking to hiking.",
   "projects.github": "GitHub",
   "projects.site.status": "Live",
   "projects.site.title": "This website",
@@ -88,8 +88,8 @@ const en = {
   "projects.trailweight.title": "Trail Weight",
   "projects.trailweight.alt":
     "Trail Weight app showing a list of hiking gear with weights and a total weight",
-  "projects.trailweight.desc1": `Trail Weight helps hikers and ultralight backpackers track the weight of their gear and instantly see what's dragging them down. Your kit is sorted from heaviest to lightest, with a pie chart showing the weight distribution of each category.`,
-  "projects.trailweight.desc2part1": `The app is built with Kotlin and Jetpack Compose, with authentication handled by Supabase and email via Resend. The code is open source on`,
+  "projects.trailweight.desc1": `Trail Weight helps hikers and ultralight backpackers track the weight of their gear and instantly see what’s dragging them down. Your kit is sorted from heaviest to lightest, with a pie chart showing the weight distribution of each category.`,
+  "projects.trailweight.desc2part1": `The app is built with Kotlin and Jetpack Compose, with a database handled with Room. The code is open source on`,
   "projects.trailweight.desc2part2": `.`,
   "projects.trailweight.cta": "View on Google Play",
   "projects.waymark.status": "Coming early 2027",
@@ -98,11 +98,11 @@ const en = {
     "Waymark showing a topographic map of the Sarek area with a hiking route and saved pins.",
   "projects.waymark.desc1": `Waymark is a Sweden-focused hiking app for planning and saving your trips. Add routes, cabins (stugor), wind shelters (vindskydd), camping spots and fishing locations, and keep them with you offline, with maps that work without signal.`,
   "projects.waymark.desc2": `It’s built with Kotlin and Jetpack Compose, with Supabase and PostGIS for accounts and geospatial data, and Room for offline storage on the phone. MapLibre powers the maps, using tiles from Lantmäteriet, and Resend handles email.`,
-  "projects.woodworking.status": "Coming soon to Google Play",
+  "projects.woodworking.status": "Now available on Google Play",
   "projects.woodworking.title": "Five Cut",
   "projects.woodworking.alt":
-    "Woodworking Helper app showing a calculator for the five-cut method to square up a table saw's crosscut sled.",
-  "projects.woodworking.desc1": `Not all apps are complex, and some solve a single problem. Woodworking Helper works out exactly how far to adjust your crosscut sled’s fence using the five-cut method. It’s a small app, but it saves time, solves a real problem, and handles quick imperial to metric conversions too.`,
+    "Five Cut app showing a calculator for the five-cut method to square up a table saw’s crosscut sled.",
+  "projects.woodworking.desc1": `Not all apps are complex, and some solve a single problem. Five Cut works out exactly how far to adjust your crosscut sled’s fence using the five-cut method. It’s a small app, but it saves time, solves a real problem, and handles quick imperial to metric conversions too.`,
   "projects.woodworking.desc2part1": `The app is built with Kotlin and Jetpack Compose, and the code is open source on`,
   "projects.woodworking.desc2part2": `.`,
   "projects.norrsken.status": "Coming soon to Google Play",
@@ -127,7 +127,7 @@ const sv: Record<UIKey, string> = {
   "thanks.text": `Jag återkommer så snart jag kan. Under tiden kan du gärna titta på mina`,
   "thanks.link": "projekt",
   "about.title": "Om mig",
-  "about.intro1": `Jag är mjukvaruutvecklare i norra Sverige och öppen för utvecklarroller i Norrbotten och på distans. Jag har precis avslutat en kandidatexamen i Computing and IT vid Open University (resultat väntas i december 2026) och har byggt och släppt fem mobilappar längs vägen, varav en finns på Google Play. Jag bygger native Android-appar i Kotlin och Jetpack Compose, och bygger just nu webbverktyg i React och TypeScript.`,
+  "about.intro1": `Jag är mjukvaruutvecklare i norra Sverige och öppen för utvecklarroller i Norrbotten och på distans. Jag har precis avslutat en kandidatexamen i Computing and IT vid Open University (resultat väntas i december 2026) och har byggt och släppt fem mobilappar längs vägen, varav två finns på Google Play. Jag bygger native Android-appar i Kotlin och Jetpack Compose, och bygger just nu webbverktyg i React och TypeScript.`,
   "about.intro2": `Innan jag började med programmering tillbringade jag över tio år inom besöksnäringen, från vandrarhem och kaféer utomlands till sju år med ett eget kafé i Cambridge. Det var där jag lärde mig vad småföretag faktiskt behöver av sin mjukvara, och vad ett dåligt verktyg kostar när man är beroende av det varje dag. Det är därför jag bygger enkla och pålitliga appar, och varför de flesta av mina appar fungerar offline.`,
   "about.intro3": `Jag arbetar gärna på både engelska och svenska. När jag inte sitter vid tangentbordet är jag oftast i verkstaden, bygger datorer eller ute i fjällen så ofta vädret tillåter, och det är då Trail Weight och Waymark kommer till nytta. Jag tar även emot enstaka frilansuppdrag.`,
   "about.skills.title": "Kompetens",
@@ -171,7 +171,7 @@ const sv: Record<UIKey, string> = {
   "index.mobileapps.woodworking.status": "Finns på Google Play",
   "index.mobileapps.woodworking.tech": "Kotlin, Jetpack Compose",
   "index.mobileapps.woodworking.imagealt":
-    "Woodworking Helper som visar kalkylatorn för femsnittsmetoden med ett beräknat justeringsmått för anhållet",
+    "Five Cut som visar kalkylatorn för femsnittsmetoden med ett beräknat justeringsmått för anhållet",
   "index.aboutme.alttext": "Adam i början av en vandring",
   "index.aboutme.title": "Om mig",
   "index.aboutme.description": `Jag tillbringade över ett årtionde inom besöksnäringen, varav sju år med mitt eget kafé i Cambridge, innan jag skolade om mig via Open University. Nu bygger jag appar och webbverktyg från norra Sverige, för småföretag och för det jag älskar, som vandring och träarbete.`,
@@ -203,7 +203,7 @@ const sv: Record<UIKey, string> = {
   "projects.trailweight.alt":
     "Trail Weight-appen som visar en lista över vandringsutrustning med vikter och totalvikt",
   "projects.trailweight.desc1": `Trail Weight hjälper vandrare och ultralättvandrare att hålla koll på vikten på sin utrustning och direkt se vad som tynger mest. Packningen sorteras från tyngst till lättast, med ett cirkeldiagram som visar viktfördelningen per kategori.`,
-  "projects.trailweight.desc2part1": `Appen är byggd med Kotlin och Jetpack Compose, med autentisering via Supabase och e-post via Resend. Koden är öppen källkod på`,
+  "projects.trailweight.desc2part1": `Appen är byggd med Kotlin och Jetpack Compose, med databas via Room. Koden är öppen källkod på`,
   "projects.trailweight.desc2part2": `.`,
   "projects.trailweight.cta": "Visa på Google Play",
   "projects.waymark.status": "Kommer i början av 2027",
@@ -212,11 +212,11 @@ const sv: Record<UIKey, string> = {
     "Waymark som visar en topografisk karta över Sarek-området med en vandringsrutt och sparade nålar.",
   "projects.waymark.desc1": `Waymark är en Sverigefokuserad vandringsapp för att planera och spara dina turer. Lägg till rutter, stugor, vindskydd, tältplatser och fiskeställen, och ha dem med dig offline, med kartor som fungerar utan mobilsignal.`,
   "projects.waymark.desc2": `Den är byggd med Kotlin och Jetpack Compose, med Supabase och PostGIS för konton och geodata, samt Room för offlinelagring på telefonen. MapLibre driver kartorna med kartdata från Lantmäteriet, och Resend hanterar e-post.`,
-  "projects.woodworking.status": "Kommer snart till Google Play",
+  "projects.woodworking.status": "Finns nu på Google Play",
   "projects.woodworking.title": "Five Cut",
   "projects.woodworking.alt":
-    "Woodworking Helper-appen som visar en kalkylator för femsnittsmetoden för att justera en kapsläde till bordsågen.",
-  "projects.woodworking.desc1": `Alla appar är inte komplexa, och vissa löser ett enda problem. Woodworking Helper räknar ut exakt hur mycket du behöver justera kapslädens anhåll med femsnittsmetoden. Det är en liten app, men den sparar tid, löser ett verkligt problem och sköter dessutom snabba omvandlingar mellan tum och millimeter.`,
+    "Five Cut-appen som visar en kalkylator för femsnittsmetoden för att justera en kapsläde till bordsågen.",
+  "projects.woodworking.desc1": `Alla appar är inte komplexa, och vissa löser ett enda problem. Five Cut räknar ut exakt hur mycket du behöver justera kapslädens anhåll med femsnittsmetoden. Det är en liten app, men den sparar tid, löser ett verkligt problem och sköter dessutom snabba omvandlingar mellan tum och millimeter.`,
   "projects.woodworking.desc2part1": `Appen är byggd med Kotlin och Jetpack Compose, och koden är öppen källkod på`,
   "projects.woodworking.desc2part2": `.`,
   "projects.norrsken.status": "Kommer snart till Google Play",
@@ -236,7 +236,7 @@ export const ui = { en, sv };
 
 export function getLangFromUrl(url: URL): Lang {
   const [, firstSegment] = url.pathname.split("/");
-  if (firstSegment in ui) return firstSegment as Lang;
+  if (Object.hasOwn(ui, firstSegment)) return firstSegment as Lang;
   return defaultLang;
 }
 
