@@ -139,6 +139,12 @@ const en = {
     "Waymark showing a topographic map of the Sarek area with a hiking route and saved pins.",
   "projects.waymark.desc1": `Waymark is a Sweden-focused hiking app for planning and saving your trips. Add routes, cabins (stugor), wind shelters (vindskydd), camping spots and fishing locations, and keep them with you offline, with maps that work without signal.`,
   "projects.waymark.desc2": `It’s built with Kotlin and Jetpack Compose, with Supabase and PostGIS for accounts and geospatial data, and Room for offline storage on the phone. MapLibre powers the maps, using tiles from Lantmäteriet, and Resend handles email.`,
+  "projects.waymark.point1":
+    "Share places with QR codes, and import or export routes as GPX files.",
+  "projects.waymark.point2":
+    "MVVM architecture, with ViewModels that can be unit tested without a real database.",
+  "projects.waymark.point3":
+    "Built as my final-year dissertation project, with JUnit and Mockito tests and CI through GitHub Actions.",
 
   // Project: Five Cut
   "projects.fivecut.status": "Now available on Google Play",
@@ -304,6 +310,12 @@ const sv: Record<UIKey, string> = {
     "Waymark som visar en topografisk karta över Sarek-området med en vandringsrutt och sparade nålar.",
   "projects.waymark.desc1": `Waymark är en Sverigefokuserad vandringsapp för att planera och spara dina turer. Lägg till rutter, stugor, vindskydd, tältplatser och fiskeställen, och ha dem med dig offline, med kartor som fungerar utan mobilsignal.`,
   "projects.waymark.desc2": `Den är byggd med Kotlin och Jetpack Compose, med Supabase och PostGIS för konton och geodata, samt Room för offlinelagring på telefonen. MapLibre driver kartorna med kartdata från Lantmäteriet, och Resend hanterar e-post.`,
+  "projects.waymark.point1":
+    "Dela platser med QR-koder, och importera eller exportera rutter som GPX-filer.",
+  "projects.waymark.point2":
+    "MVVM-arkitektur, med ViewModels som kan enhetstestas utan en riktig databas.",
+  "projects.waymark.point3":
+    "Byggd som mitt examensarbete, med tester i JUnit och Mockito och CI via GitHub Actions.",
 
   // Project: Five Cut
   "projects.fivecut.status": "Finns nu på Google Play",

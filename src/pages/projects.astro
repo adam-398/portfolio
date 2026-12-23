@@ -17,7 +17,7 @@ const t = useTranslations(lang);
 ---
 
 <BaseLayout title={t("projects.meta.title")} description={t("projects.meta.description")}>
-  <Section>
+  <Section border={false}>
     <Container>
       <h1 class="font-serif text-5xl leading-tight lg:text-7xl">{t("projects.title")}</h1>
       <p class="mt-6 text-lg text-ink-muted lg:text-xl">{t("projects.subtitle")}</p>
@@ -53,6 +53,41 @@ const t = useTranslations(lang);
             </a>
             {t("projects.portfolio.desc2part2")}
           </p>
+        </div>
+      </div>
+    </Container>
+  </Section>
+
+  <!-- Waymark -->
+  <Section id="waymark">
+    <Container>
+      <div class="grid items-center gap-12 lg:grid-cols-2">
+        <PhoneFrame
+          class="w-48 lg:order-last lg:w-64"
+          image={waymarkHero}
+          alt={t("projects.waymark.alt")}
+        />
+        <div>
+          <p class="mb-6 flex items-center gap-2 text-sm 2xl:text-base">
+            <span class="size-2 bg-accent" aria-hidden="true"></span>
+            {t("projects.waymark.status")}
+          </p>
+          <div class="space-y-6">
+            <h2 class="font-serif text-5xl leading-tight lg:text-6xl 2xl:text-7xl">
+              {t("projects.waymark.title")}
+            </h2>
+            <p class="max-w-md text-lg leading-relaxed text-ink-muted 2xl:max-w-lg 2xl:text-xl">
+              {t("projects.waymark.desc1")}
+            </p>
+            <ul class="max-w-md list-disc space-y-2 pl-5 text-lg leading-relaxed text-ink-muted marker:text-accent 2xl:max-w-lg 2xl:text-xl">
+              <li>{t("projects.waymark.point1")}</li>
+              <li>{t("projects.waymark.point2")}</li>
+              <li>{t("projects.waymark.point3")}</li>
+            </ul>
+            <p class="max-w-md text-lg leading-relaxed text-ink-muted 2xl:max-w-lg 2xl:text-xl">
+              {t("projects.waymark.desc2")}
+            </p>
+          </div>
         </div>
       </div>
     </Container>
@@ -136,36 +171,6 @@ const t = useTranslations(lang);
     </Container>
   </Section>
 
-  <!-- Waymark -->
-  <Section id="waymark">
-    <Container>
-      <div class="grid items-center gap-12 lg:grid-cols-2">
-        <PhoneFrame
-          class="w-48 lg:order-last lg:w-64"
-          image={waymarkHero}
-          alt={t("projects.waymark.alt")}
-        />
-        <div>
-          <p class="mb-6 flex items-center gap-2 text-sm 2xl:text-base">
-            <span class="size-2 bg-accent" aria-hidden="true"></span>
-            {t("projects.waymark.status")}
-          </p>
-          <div class="space-y-6">
-            <h2 class="font-serif text-5xl leading-tight lg:text-6xl 2xl:text-7xl">
-              {t("projects.waymark.title")}
-            </h2>
-            <p class="max-w-md text-lg leading-relaxed text-ink-muted 2xl:max-w-lg 2xl:text-xl">
-              {t("projects.waymark.desc1")}
-            </p>
-            <p class="max-w-md text-lg leading-relaxed text-ink-muted 2xl:max-w-lg 2xl:text-xl">
-              {t("projects.waymark.desc2")}
-            </p>
-          </div>
-        </div>
-      </div>
-    </Container>
-  </Section>
-
   <!-- Woodworking Helper -->
   <Section id="fivecut">
     <Container>
@@ -195,7 +200,7 @@ const t = useTranslations(lang);
               </a>
               {t("projects.fivecut.desc2part2")}
             </p>
-                        <p>
+            <p>
               <a
                 href="https://play.google.com/store/apps/details?id=dev.auroralaboratories.fivecutmethod"
                 class="text-lg underline decoration-accent underline-offset-8 2xl:text-xl"
