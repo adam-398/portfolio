@@ -5,13 +5,11 @@ import Section from "../components/Section.astro";
 import Container from "../components/Container.astro";
 import LaptopWithPhone from "../components/LaptopWithPhone.astro";
 import AppCard from "../components/AppCard.astro";
-import trailWeightShot from "../assets/screenshots/trail-weight-hero.png";
-import waymarkShot from "../assets/screenshots/waymark-hero.png";
-import fiveCutHero2 from "../assets/screenshots/five-cut-hero-2.png"
 import countedLaptopShot from "../assets/screenshots/stocktake-laptop-hero.png";
 import countedPhoneShot from "../assets/screenshots/stocktake-phone-hero.png";
 import myPhoto2 from "../assets/my-photo-2.png";
 import { defaultLang, getLangFromUrl, useTranslations } from "../i18n/ui";
+import { projects } from "../data/projects";
 
 const lang = getLangFromUrl(Astro.url);
 const t = useTranslations(lang);
@@ -93,31 +91,20 @@ const base = lang === defaultLang ? "" : `/${lang}`;
       <h2 class="mb-12 font-serif text-5xl leading-tight lg:text-6xl 2xl:text-7xl">
         {t("index.mobileapps.title")}
       </h2>
-      <div class="grid gap-12 sm:grid-cols-2 lg:grid-cols-3">
-        <AppCard
-          name={t("index.mobileapps.trailweight.title")}
-          description={t("index.mobileapps.trailweight.description")}
-          status={t("index.mobileapps.trailweight.status")}
-          tech={t("index.mobileapps.trailweight.tech").split(", ")}
-          image={trailWeightShot}
-          imageAlt={t("index.mobileapps.trailweight.imagealt")}
-        />
-        <AppCard
-          name={t("index.mobileapps.waymark.title")}
-          description={t("index.mobileapps.waymark.description")}
-          status={t("index.mobileapps.waymark.status")}
-          tech={t("index.mobileapps.waymark.tech").split(", ")}
-          image={waymarkShot}
-          imageAlt={t("index.mobileapps.waymark.imagealt")}
-        />
-        <AppCard
-          name={t("index.mobileapps.woodworking.title")}
-          description={t("index.mobileapps.woodworking.description")}
-          status={t("index.mobileapps.woodworking.status")}
-          tech={t("index.mobileapps.woodworking.tech").split(", ")}
-          image={fiveCutHero2}
-          imageAlt={t("index.mobileapps.woodworking.imagealt")}
-        />
+      <div class="grid gap-12 sm:grid-cols-2 lg:grid-cols-2">
+{projects
+  .filter((project) => project.category === "apps")
+  .map((project) => (
+    <AppCard
+      name={t(`${project.key}.title`)}
+      description={t(`${project.key}.description`)}
+      status={t(`${project.key}.status`)}
+      tech={t(`${project.key}.tech`).split(", ")}
+      image={project.images[0]}
+      imageAlt={t(`${project.key}.alt`)}
+      href={`${base}/projects/#${project.id}`}
+    />
+  ))}
       </div>
     </Container>
   </Section>

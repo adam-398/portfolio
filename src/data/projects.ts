@@ -5,7 +5,7 @@ import trailWeightHero from "../assets/screenshots/trail-weight-hero.png";
 import waymarkHero from "../assets/screenshots/waymark-hero.png";
 
 
-import fiveCutHero from "../assets/screenshots/five-cut-hero-2.png"
+import fiveCutHero from "../assets/screenshots/five-cut-hero.png"
 import fiveCut2 from "../assets/screenshots/five-cut-2.png";
 
 
@@ -18,7 +18,7 @@ export const projects = [
     id: "portfolio",
     category: "websites",
     featured: true,
-    key: "index.work.portfolio",
+    key: "projects.portfolio",
     href: "https://adam-hodges.vercel.app",
     images: []
   },
@@ -26,7 +26,7 @@ export const projects = [
     id: "pottery",
     category: "websites",
     featured: true,
-    key: "index.work.pottery",
+    key: "projects.pottery",
     href: "https://www.johnhodgespottery.com/",
     images: []
   },
@@ -34,7 +34,7 @@ export const projects = [
     id: "counted",
     category: "tools",
     featured: true,
-    key: "index.work.counted",
+    key: "projects.counted",
     href: null,
     images: [countedLaptopShot, countedPhoneShot]
   },
@@ -42,7 +42,7 @@ export const projects = [
     id: "trailweight",
     category: "apps",
     featured: true,
-    key: "index.work.trailweight",
+    key: "projects.trailweight",
     href: "https://play.google.com/store/apps/details?id=dev.auroralaboratories.trailweight",
     images:[trailWeightHero]
   },
@@ -50,7 +50,7 @@ export const projects = [
     id: "fivecut",
     category: "apps",
     featured: true,
-    key: "index.work.fivecut",
+    key: "projects.fivecut",
     href: "https://play.google.com/store/apps/details?id=dev.auroralaboratories.fivecutmethod",
     images: [fiveCutHero, fiveCut2]
   },
@@ -58,7 +58,7 @@ export const projects = [
     id: "waymark",
     category: "apps",
     featured: true,
-    key: "index.work.waymark",
+    key: "projects.waymark",
     href: null,
     images: [waymarkHero]
   },
@@ -66,7 +66,7 @@ export const projects = [
     id: "norrsken",
     category: "apps",
     featured: true,
-    key: "index.work.norrsken",
+    key: "projects.norrsken",
     href: null,
     images: [norrskenHero]
   }

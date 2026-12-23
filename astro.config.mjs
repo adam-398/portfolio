@@ -1,5 +1,6 @@
 // @ts-check
 import { defineConfig } from "astro/config";
+import { missingImages } from "./missing-images.mjs";
 
 import tailwindcss from "@tailwindcss/vite";
 
@@ -12,6 +13,6 @@ export default defineConfig({
     routing: { prefixDefaultLocale: false },
   },
   vite: {
-    plugins: [tailwindcss()],
+    plugins: [missingImages(), tailwindcss()],
   },
 });

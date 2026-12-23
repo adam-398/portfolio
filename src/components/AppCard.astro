@@ -1,17 +1,20 @@
 ---
 import PhoneFrame from "./PhoneFrame.astro";
 import type { ImageMetadata } from "astro";
+import { getLangFromUrl, useTranslations } from "../i18n/ui";
 
 interface Props {
   name: string;
   description: string;
   status: string;
+  href?: string;
   tech: string[];
   image?: ImageMetadata;
   imageAlt?: string;
 }
 
-const { name, description, status, tech, image, imageAlt } = Astro.props;
+const { name, description, status, href, tech, image, imageAlt } = Astro.props;
+const t = useTranslations(getLangFromUrl(Astro.url));
 ---
 
 <article class="flex items-start gap-6 sm:block">
@@ -27,5 +30,10 @@ const { name, description, status, tech, image, imageAlt } = Astro.props;
     </p>
 
     <p class="text-sm text-ink-muted">{tech.join(", ")}</p>
+    {href && (
+      <p class="mb-3 py-2 font-medium">
+        <a href={href}>{t("index.seeProject")}</a>
+      </p>
+    )}
   </div>
 </article>
