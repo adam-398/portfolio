@@ -17,7 +17,7 @@ const { name, description, status, href, tech, image, imageAlt } = Astro.props;
 const t = useTranslations(getLangFromUrl(Astro.url));
 ---
 
-<article class="flex items-start gap-6 sm:block">
+<article class="relative flex items-start gap-6 sm:block">
   <PhoneFrame class="w-28 shrink-0 sm:mb-8 sm:w-44 lg:w-48 2xl:w-56" image={image} alt={imageAlt} />
 
   <div>
@@ -32,7 +32,13 @@ const t = useTranslations(getLangFromUrl(Astro.url));
     <p class="text-sm text-ink-muted">{tech.join(", ")}</p>
     {href && (
       <p class="mb-3 py-2 font-medium">
-        <a href={href}>{t("index.seeProject")}</a>
+        <a
+  href={href}
+  aria-label={`${t("index.seeProject")}: ${name}`}
+  class="underline decoration-accent underline-offset-8"
+>
+  {t("index.seeProject")}
+</a>
       </p>
     )}
   </div>
