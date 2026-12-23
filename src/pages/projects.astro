@@ -61,33 +61,35 @@ const t = useTranslations(lang);
   <!-- Waymark -->
   <Section id="waymark">
     <Container>
-      <div class="grid items-center gap-12 lg:grid-cols-2">
-        <PhoneFrame
-          class="w-48 lg:order-last lg:w-64"
-          image={waymarkHero}
-          alt={t("projects.waymark.alt")}
-        />
-        <div>
+      <div class="grid gap-x-12 gap-y-8 lg:grid-cols-2 lg:gap-y-6">
+        <div class="lg:self-end">
           <p class="mb-6 flex items-center gap-2 text-sm 2xl:text-base">
             <span class="size-2 bg-accent" aria-hidden="true"></span>
             {t("projects.waymark.status")}
           </p>
-          <div class="space-y-6">
-            <h2 class="font-serif text-5xl leading-tight lg:text-6xl 2xl:text-7xl">
-              {t("projects.waymark.title")}
-            </h2>
-            <p class="max-w-md text-lg leading-relaxed text-ink-muted 2xl:max-w-lg 2xl:text-xl">
-              {t("projects.waymark.desc1")}
-            </p>
-            <ul class="max-w-md list-disc space-y-2 pl-5 text-lg leading-relaxed text-ink-muted marker:text-accent 2xl:max-w-lg 2xl:text-xl">
-              <li>{t("projects.waymark.point1")}</li>
-              <li>{t("projects.waymark.point2")}</li>
-              <li>{t("projects.waymark.point3")}</li>
-            </ul>
-            <p class="max-w-md text-lg leading-relaxed text-ink-muted 2xl:max-w-lg 2xl:text-xl">
-              {t("projects.waymark.desc2")}
-            </p>
-          </div>
+          <h2 class="font-serif text-5xl leading-tight lg:text-6xl 2xl:text-7xl">
+            {t("projects.waymark.title")}
+          </h2>
+        </div>
+
+        <PhoneFrame
+          class="w-48 lg:col-start-2 lg:row-span-2 lg:row-start-1 lg:w-64 lg:self-center"
+          image={waymarkHero}
+          alt={t("projects.waymark.alt")}
+        />
+
+        <div class="space-y-6 lg:self-start">
+          <p class="max-w-md text-lg leading-relaxed text-ink-muted 2xl:max-w-lg 2xl:text-xl">
+            {t("projects.waymark.desc1")}
+          </p>
+          <ul class="max-w-md list-disc space-y-2 pl-5 text-lg leading-relaxed text-ink-muted marker:text-accent 2xl:max-w-lg 2xl:text-xl">
+            <li>{t("projects.waymark.point1")}</li>
+            <li>{t("projects.waymark.point2")}</li>
+            <li>{t("projects.waymark.point3")}</li>
+          </ul>
+          <p class="max-w-md text-lg leading-relaxed text-ink-muted 2xl:max-w-lg 2xl:text-xl">
+            {t("projects.waymark.desc2")}
+          </p>
         </div>
       </div>
     </Container>
@@ -96,8 +98,8 @@ const t = useTranslations(lang);
   <!-- Counted -->
   <Section id="counted">
     <Container>
-      <div class="grid items-center gap-12 lg:grid-cols-[2fr_3fr]">
-        <div>
+      <div class="grid gap-x-12 gap-y-8 lg:grid-cols-[2fr_3fr] lg:gap-y-6">
+        <div class="lg:self-end">
           <p class="mb-6 flex items-center gap-2 text-sm 2xl:text-base">
             <span class="size-2 bg-accent" aria-hidden="true"></span>
             {t("projects.counted.status")}
@@ -105,19 +107,25 @@ const t = useTranslations(lang);
           <h2 class="font-serif text-5xl leading-tight lg:text-6xl 2xl:text-7xl">
             {t("projects.counted.title")}
           </h2>
-          <p class="mb-6 font-serif text-2xl italic text-ink-muted lg:text-3xl 2xl:text-4xl">
+          <p class="font-serif text-2xl italic text-ink-muted lg:text-3xl 2xl:text-4xl">
             {t("projects.counted.subtitle")}
           </p>
+        </div>
+
+        <div class="lg:col-start-2 lg:row-span-2 lg:row-start-1 lg:self-center">
+          <LaptopWithPhone
+            laptop={countedLaptopShot}
+            laptopAlt={t("projects.counted.laptopAlt")}
+            phone={countedPhoneShot}
+            phoneAlt={t("projects.counted.phoneAlt")}
+          />
+        </div>
+
+        <div class="lg:self-start">
           <p class="max-w-md text-lg leading-relaxed text-ink-muted 2xl:max-w-lg 2xl:text-xl">
             {t("projects.counted.description")}
           </p>
         </div>
-        <LaptopWithPhone
-          laptop={countedLaptopShot}
-          laptopAlt={t("projects.counted.laptopAlt")}
-          phone={countedPhoneShot}
-          phoneAlt={t("projects.counted.phoneAlt")}
-        />
       </div>
     </Container>
   </Section>
@@ -125,92 +133,100 @@ const t = useTranslations(lang);
   <!-- Trail Weight -->
   <Section id="trailweight">
     <Container>
-      <div class="grid items-center gap-12 lg:grid-cols-2">
-        <PhoneFrame
-          class="w-48 lg:w-64"
-          image={trailWeightHero}
-          alt={t("projects.trailweight.alt")}
-        />
-        <div>
+      <div class="grid gap-x-12 gap-y-8 lg:grid-cols-2 lg:gap-y-6">
+        <div class="lg:col-start-2 lg:self-end">
           <p class="mb-6 flex items-center gap-2 text-sm 2xl:text-base">
             <span class="size-2 bg-accent" aria-hidden="true"></span>
             {t("projects.trailweight.status")}
           </p>
-          <div class="space-y-6">
-            <h2 class="font-serif text-5xl leading-tight lg:text-6xl 2xl:text-7xl">
-              {t("projects.trailweight.title")}
-            </h2>
-            <p class="max-w-md text-lg leading-relaxed text-ink-muted 2xl:max-w-lg 2xl:text-xl">
-              {t("projects.trailweight.desc1")}
-            </p>
-            <p class="max-w-md text-lg leading-relaxed text-ink-muted 2xl:max-w-lg 2xl:text-xl">
-              {t("projects.trailweight.desc2part1")}{" "}
-              <a
-                href="https://github.com/adam-398/trailweight"
-                class="underline decoration-accent underline-offset-4"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                {t("projects.github")}
-              </a>
-              {t("projects.trailweight.desc2part2")}
-            </p>
-            <p>
-              <a
-                href="https://play.google.com/store/apps/details?id=dev.auroralaboratories.trailweight"
-                class="text-lg underline decoration-accent underline-offset-8 2xl:text-xl"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                {t("projects.trailweight.cta")}
-              </a>
-            </p>
-          </div>
+          <h2 class="font-serif text-5xl leading-tight lg:text-6xl 2xl:text-7xl">
+            {t("projects.trailweight.title")}
+          </h2>
+        </div>
+
+        <PhoneFrame
+          class="w-48 lg:col-start-1 lg:row-span-2 lg:row-start-1 lg:w-64 lg:self-center"
+          image={trailWeightHero}
+          alt={t("projects.trailweight.alt")}
+        />
+
+        <div class="space-y-6 lg:col-start-2 lg:self-start">
+          <p class="max-w-md text-lg leading-relaxed text-ink-muted 2xl:max-w-lg 2xl:text-xl">
+            {t("projects.trailweight.desc1")}
+          </p>
+          <p class="max-w-md text-lg leading-relaxed text-ink-muted 2xl:max-w-lg 2xl:text-xl">
+            {t("projects.trailweight.desc2part1")}{" "}
+            <a
+              href="https://github.com/adam-398/trailweight"
+              class="underline decoration-accent underline-offset-4"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              {t("projects.github")}
+            </a>
+            {t("projects.trailweight.desc2part2")}
+          </p>
+          <p>
+            <a
+              href="https://play.google.com/store/apps/details?id=dev.auroralaboratories.trailweight"
+              class="text-lg underline decoration-accent underline-offset-8 2xl:text-xl"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              {t("projects.trailweight.cta")}
+            </a>
+          </p>
         </div>
       </div>
     </Container>
   </Section>
 
-  <!-- Woodworking Helper -->
+  <!-- Five Cut -->
   <Section id="fivecut">
     <Container>
-      <div class="grid items-center gap-12 lg:grid-cols-2">
-        <PhoneFrame class="w-48 lg:w-64" image={fiveCutShot2} alt={t("projects.fivecut.alt")} />
-        <div>
+      <div class="grid gap-x-12 gap-y-8 lg:grid-cols-2 lg:gap-y-6">
+        <div class="lg:col-start-2 lg:self-end">
           <p class="mb-6 flex items-center gap-2 text-sm 2xl:text-base">
             <span class="size-2 bg-accent" aria-hidden="true"></span>
             {t("projects.fivecut.status")}
           </p>
-          <div class="space-y-6">
-            <h2 class="font-serif text-5xl leading-tight lg:text-6xl 2xl:text-7xl">
-              {t("projects.fivecut.title")}
-            </h2>
-            <p class="max-w-md text-lg leading-relaxed text-ink-muted 2xl:max-w-lg 2xl:text-xl">
-              {t("projects.fivecut.desc1")}
-            </p>
-            <p class="max-w-md text-lg leading-relaxed text-ink-muted 2xl:max-w-lg 2xl:text-xl">
-              {t("projects.fivecut.desc2part1")}{" "}
-              <a
-                href="https://github.com/adam-398/5-cut-calculator-kotlin"
-                class="underline decoration-accent underline-offset-4"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                {t("projects.github")}
-              </a>
-              {t("projects.fivecut.desc2part2")}
-            </p>
-            <p>
-              <a
-                href="https://play.google.com/store/apps/details?id=dev.auroralaboratories.fivecutmethod"
-                class="text-lg underline decoration-accent underline-offset-8 2xl:text-xl"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                {t("projects.trailweight.cta")}
-              </a>
-            </p>
-          </div>
+          <h2 class="font-serif text-5xl leading-tight lg:text-6xl 2xl:text-7xl">
+            {t("projects.fivecut.title")}
+          </h2>
+        </div>
+
+        <PhoneFrame
+          class="w-48 lg:col-start-1 lg:row-span-2 lg:row-start-1 lg:w-64 lg:self-center"
+          image={fiveCutShot2}
+          alt={t("projects.fivecut.alt")}
+        />
+
+        <div class="space-y-6 lg:col-start-2 lg:self-start">
+          <p class="max-w-md text-lg leading-relaxed text-ink-muted 2xl:max-w-lg 2xl:text-xl">
+            {t("projects.fivecut.desc1")}
+          </p>
+          <p class="max-w-md text-lg leading-relaxed text-ink-muted 2xl:max-w-lg 2xl:text-xl">
+            {t("projects.fivecut.desc2part1")}{" "}
+            <a
+              href="https://github.com/adam-398/5-cut-calculator-kotlin"
+              class="underline decoration-accent underline-offset-4"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              {t("projects.github")}
+            </a>
+            {t("projects.fivecut.desc2part2")}
+          </p>
+          <p>
+            <a
+              href="https://play.google.com/store/apps/details?id=dev.auroralaboratories.fivecutmethod"
+              class="text-lg underline decoration-accent underline-offset-8 2xl:text-xl"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              {t("projects.trailweight.cta")}
+            </a>
+          </p>
         </div>
       </div>
     </Container>
@@ -219,37 +235,39 @@ const t = useTranslations(lang);
   <!-- Norrsken -->
   <Section id="norrsken" border={false}>
     <Container>
-      <div class="grid items-center gap-12 lg:grid-cols-2">
-        <PhoneFrame
-          class="w-48 lg:order-last lg:w-64"
-          image={norrskenHero}
-          alt={t("projects.norrsken.alt")}
-        />
-        <div>
+      <div class="grid gap-x-12 gap-y-8 lg:grid-cols-2 lg:gap-y-6">
+        <div class="lg:self-end">
           <p class="mb-6 flex items-center gap-2 text-sm 2xl:text-base">
             <span class="size-2 bg-accent" aria-hidden="true"></span>
             {t("projects.norrsken.status")}
           </p>
-          <div class="space-y-6">
-            <h2 class="font-serif text-5xl leading-tight lg:text-6xl 2xl:text-7xl">
-              {t("projects.norrsken.title")}
-            </h2>
-            <p class="max-w-md text-lg leading-relaxed text-ink-muted 2xl:max-w-lg 2xl:text-xl">
-              {t("projects.norrsken.desc1")}
-            </p>
-            <p class="max-w-md text-lg leading-relaxed text-ink-muted 2xl:max-w-lg 2xl:text-xl">
-              {t("projects.norrsken.desc2part1")}{" "}
-              <a
-                href="https://github.com/adam-398/norrsken-kotlin"
-                class="underline decoration-accent underline-offset-4"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                {t("projects.github")}
-              </a>
-              {t("projects.norrsken.desc2part2")}
-            </p>
-          </div>
+          <h2 class="font-serif text-5xl leading-tight lg:text-6xl 2xl:text-7xl">
+            {t("projects.norrsken.title")}
+          </h2>
+        </div>
+
+        <PhoneFrame
+          class="w-48 lg:col-start-2 lg:row-span-2 lg:row-start-1 lg:w-64 lg:self-center"
+          image={norrskenHero}
+          alt={t("projects.norrsken.alt")}
+        />
+
+        <div class="space-y-6 lg:self-start">
+          <p class="max-w-md text-lg leading-relaxed text-ink-muted 2xl:max-w-lg 2xl:text-xl">
+            {t("projects.norrsken.desc1")}
+          </p>
+          <p class="max-w-md text-lg leading-relaxed text-ink-muted 2xl:max-w-lg 2xl:text-xl">
+            {t("projects.norrsken.desc2part1")}{" "}
+            <a
+              href="https://github.com/adam-398/norrsken-kotlin"
+              class="underline decoration-accent underline-offset-4"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              {t("projects.github")}
+            </a>
+            {t("projects.norrsken.desc2part2")}
+          </p>
         </div>
       </div>
     </Container>
