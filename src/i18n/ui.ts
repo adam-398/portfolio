@@ -139,11 +139,14 @@ const en = {
     "Waymark showing a topographic map of the Sarek area with a hiking route and saved pins.",
   "projects.waymark.desc1": `Waymark is a Sweden-focused hiking app for planning and saving your trips. Add routes, cabins (stugor), wind shelters (vindskydd), camping spots and fishing locations, and keep them with you offline, with maps that work without signal.`,
   "projects.waymark.desc2": `It’s built with Kotlin and Jetpack Compose, with Supabase and PostGIS for accounts and geospatial data, and Room for offline storage on the phone. MapLibre powers the maps, using tiles from Lantmäteriet, and Resend handles email.`,
-  "projects.waymark.point1":
-    "Share places with QR codes, and import or export routes as GPX files.",
-  "projects.waymark.point2":
+  "projects.waymark.point1": `Get accurate elevation profiles and distance calculations for your hikes.`,
+  "projects.waymark.point2":"Assign attributes to your saved locations, like names, descriptions, photos, notes.",   
+  "projects.waymark.point3":"Save and share your favourite locations and hikes via QR code.",
+  "projects.waymark.point4":
+    "Import or export routes as GPX files.",
+  "projects.waymark.point5":
     "MVVM architecture, with ViewModels that can be unit tested without a real database.",
-  "projects.waymark.point3":
+  "projects.waymark.point6":
     "Built as my final-year dissertation project, with JUnit and Mockito tests and CI through GitHub Actions.",
 
   // Project: Five Cut
@@ -304,19 +307,22 @@ const sv: Record<UIKey, string> = {
   // Project: Waymark
   "projects.waymark.status": "Kommer i början av 2027",
   "projects.waymark.title": "Waymark",
-  "projects.waymark.description": "Planera och navigera på dina äventyr.",
+  "projects.waymark.description": "Planera dina äventyr och hitta rätt.",
   "projects.waymark.tech": "Kotlin, Jetpack Compose, Supabase, MapLibre, Room",
   "projects.waymark.alt":
-    "Waymark som visar en topografisk karta över Sarek-området med en vandringsrutt och sparade nålar.",
-  "projects.waymark.desc1": `Waymark är en Sverigefokuserad vandringsapp för att planera och spara dina turer. Lägg till rutter, stugor, vindskydd, tältplatser och fiskeställen, och ha dem med dig offline, med kartor som fungerar utan mobilsignal.`,
-  "projects.waymark.desc2": `Den är byggd med Kotlin och Jetpack Compose, med Supabase och PostGIS för konton och geodata, samt Room för offlinelagring på telefonen. MapLibre driver kartorna med kartdata från Lantmäteriet, och Resend hanterar e-post.`,
-  "projects.waymark.point1":
-    "Dela platser med QR-koder, och importera eller exportera rutter som GPX-filer.",
-  "projects.waymark.point2":
-    "MVVM-arkitektur, med ViewModels som kan enhetstestas utan en riktig databas.",
-  "projects.waymark.point3":
+    "Waymark som visar en topografisk karta över Sarek med en vandringsrutt och sparade platser.",
+  "projects.waymark.desc1": `Waymark är en vandringsapp för Sverige där du planerar och sparar dina turer. Lägg till rutter, stugor, vindskydd, lägerplatser och fiskeplatser, och ha dem med dig offline, med kartor som fungerar utan täckning.`,
+  "projects.waymark.desc2": `Appen är byggd med Kotlin och Jetpack Compose, med Supabase och PostGIS för konton och geodata, och Room för offlinelagring i telefonen. MapLibre driver kartorna med kartplattor från Lantmäteriet, och Resend sköter e-posten.`,
+  "projects.waymark.point1": `Få exakta höjdprofiler och avståndsberäkningar för dina vandringar.`,
+  "projects.waymark.point2": "Lägg till information på dina sparade platser, som namn, beskrivningar, foton och anteckningar.",
+  "projects.waymark.point3": "Spara och dela dina favoritplatser och vandringar med QR-kod.",
+  "projects.waymark.point4":
+    "Importera eller exportera rutter som GPX-filer.",
+  "projects.waymark.point5":
+    "MVVM-arkitektur med ViewModels som kan enhetstestas utan en riktig databas.",
+  "projects.waymark.point6":
     "Byggd som mitt examensarbete, med tester i JUnit och Mockito och CI via GitHub Actions.",
-
+    
   // Project: Five Cut
   "projects.fivecut.status": "Finns nu på Google Play",
   "projects.fivecut.title": "Five Cut",
