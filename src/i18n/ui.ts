@@ -23,9 +23,9 @@ const en = {
 
   // ---------- About page ----------
   "about.title": "About",
-  "about.intro1": `I’m a software developer in northern Sweden, open to developer roles in Norrbotten and remotely. I’ve just finished a BSc in Computing and IT with the Open University (results due December 2026), and I’ve shipped five mobile apps along the way, two of them live on Google Play. I build native Android apps in Kotlin and Jetpack Compose, and I’m currently building web tools in React and TypeScript.`,
-  "about.intro2": `Before software, I spent over ten years in hospitality, from hostels and cafés abroad to seven years running my own café in Cambridge. That’s where I learned what small businesses actually need from software, and how much a bad tool costs when you’re relying on it every day. It’s why I build things that are simple and dependable, and why most of my apps work offline.`,
-  "about.intro3": `I can work in English or Swedish. Away from the keyboard I’m usually in the workshop, building computers, or out in the mountains as often as the weather allows, which is where Trail Weight and Waymark come in handy. I also take on the occasional freelance project.`,
+  "about.intro1": `I’m a software developer in northern Sweden, open to developer roles in Norrbotten and remotely. I’ve just finished a BSc in Computing and IT with the Open University, and built several mobile apps along the way, two of them live on Google Play. I build native Android apps in Kotlin and Jetpack Compose, and I’m currently building web tools in React and TypeScript.`,
+  "about.intro2": `Before software, I spent over ten years in hospitality, from hostels and cafés abroad to seven years running my own café in Cambridge. I relied on software every day there, and saw how much a bad tool costs a small business. That’s why I keep my apps simple, and why most of them work offline.`,
+  "about.intro3": `I work in English or Swedish. Away from the keyboard I’m usually in the workshop, building computers, or out in the mountains, where I use Trail Weight and Waymark myself. I also take on the occasional freelance project.`,
 
   // About: skills
   "about.skills.title": "Skills",
@@ -208,10 +208,10 @@ const sv: Record<UIKey, string> = {
 
   // ---------- About page ----------
   "about.title": "Om mig",
-  "about.intro1": `Jag är mjukvaruutvecklare i norra Sverige och öppen för utvecklarroller i Norrbotten och på distans. Jag har precis avslutat en kandidatexamen i Computing and IT vid Open University (resultat väntas i december 2026) och har byggt och släppt fem mobilappar längs vägen, varav två finns på Google Play. Jag bygger native Android-appar i Kotlin och Jetpack Compose, och bygger just nu webbverktyg i React och TypeScript.`,
-  "about.intro2": `Innan jag började med programmering tillbringade jag över tio år inom besöksnäringen, från vandrarhem och kaféer utomlands till sju år med ett eget kafé i Cambridge. Det var där jag lärde mig vad småföretag faktiskt behöver av sin mjukvara, och vad ett dåligt verktyg kostar när man är beroende av det varje dag. Det är därför jag bygger enkla och pålitliga appar, och varför de flesta av mina appar fungerar offline.`,
-  "about.intro3": `Jag arbetar gärna på både engelska och svenska. När jag inte sitter vid tangentbordet är jag oftast i verkstaden, bygger datorer eller ute i fjällen så ofta vädret tillåter, och det är då Trail Weight och Waymark kommer till nytta. Jag tar även emot enstaka frilansuppdrag.`,
-
+  "about.intro1": `Jag är mjukvaruutvecklare i norra Sverige och öppen för utvecklarroller i Norrbotten och på distans. Jag har precis avslutat en kandidatexamen i Computing and IT vid Open University och har byggt flera mobilappar längs vägen, varav två finns på Google Play. Jag bygger native Android-appar i Kotlin och Jetpack Compose, och just nu bygger jag webbverktyg i React och TypeScript.`,
+  "about.intro2": `Innan jag började med programmering arbetade jag i över tio år inom besöksnäringen, från vandrarhem och kaféer utomlands till sju år med mitt eget kafé i Cambridge. Där var jag beroende av mjukvara varje dag och såg hur mycket ett dåligt verktyg kostar ett litet företag. Därför håller jag mina appar enkla, och därför fungerar de flesta av dem offline.`,
+  "about.intro3": `Jag arbetar på svenska eller engelska. När jag inte sitter vid tangentbordet är jag oftast i verkstaden, bygger datorer eller är ute i fjällen, där jag själv använder Trail Weight och Waymark. Jag tar även emot enstaka frilansuppdrag.`,
+  
   // About: skills
   "about.skills.title": "Kompetens",
   "about.skills.languages": "Språk",
