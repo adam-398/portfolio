@@ -14,6 +14,15 @@ import { getLangFromUrl, useTranslations } from "../i18n/ui";
 
 const lang = getLangFromUrl(Astro.url);
 const t = useTranslations(lang);
+
+import { projects } from "../data/projects";
+
+const waymark = projects.find((p) => p.id === "waymark")!;
+const waymarkShots = waymark.shots.map((s) => ({
+  image: s.image,
+  alt: t(s.alt),
+  caption: t(s.caption),
+}));
 ---
 
 <BaseLayout title={t("projects.meta.title")} description={t("projects.meta.description")}>
@@ -95,6 +104,22 @@ const t = useTranslations(lang);
           </p>
         </div>
       </div>
+      <ul
+        class="mt-16 flex snap-x snap-mandatory gap-8 overflow-x-auto pb-4 lg:grid lg:grid-cols-4 lg:overflow-visible lg:pb-0"
+        aria-label={t("projects.waymark.shots.label")}
+        tabindex="0"
+      >
+        {waymarkShots.map(({ image, alt, caption }) => (
+          <li class="w-48 shrink-0 snap-center lg:w-auto">
+            <figure>
+              <PhoneFrame class="w-full" image={image} alt={alt} />
+              <figcaption class="mt-4 max-w-56 text-base leading-snug text-ink-muted">
+                {caption}
+              </figcaption>
+            </figure>
+          </li>
+        ))}
+      </ul>
     </Container>
   </Section>
 

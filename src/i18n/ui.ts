@@ -140,14 +140,26 @@ const en = {
   "projects.waymark.desc1": `Waymark is a Sweden-focused hiking app for planning and saving your trips. Add routes, cabins (stugor), wind shelters (vindskydd), camping spots and fishing locations, and keep them with you offline, with maps that work without signal.`,
   "projects.waymark.desc2": `It’s built with Kotlin and Jetpack Compose, with Supabase and PostGIS for accounts and geospatial data, and Room for offline storage on the phone. MapLibre powers the maps, using tiles from Lantmäteriet, and Resend handles email.`,
   "projects.waymark.point1": `Get accurate elevation profiles and distance calculations for your hikes.`,
-  "projects.waymark.point2":"Assign attributes to your saved locations, like names, descriptions, photos, notes.",   
-  "projects.waymark.point3":"Save and share your favourite locations and hikes via QR code.",
-  "projects.waymark.point4":
-    "Import or export routes as GPX files.",
+  "projects.waymark.point2":
+    "Assign attributes to your saved locations, like names, descriptions, photos and notes.",
+  "projects.waymark.point3": "Save and share your favourite locations and hikes via QR code.",
+  "projects.waymark.point4": "Import or export routes as GPX files.",
   "projects.waymark.point5":
     "MVVM architecture, with ViewModels that can be unit tested without a real database.",
   "projects.waymark.point6":
     "Built as my final-year dissertation project, with JUnit and Mockito tests and CI through GitHub Actions.",
+  "projects.waymark.shots.label": "Waymark screenshots",
+  "projects.waymark.shots.route.caption": "Elevation profile, distance and photos for a route.",
+  "projects.waymark.shots.route.alt":
+    "Waymark showing the Salto–Kvikkjokk route, 71.2 km with 1,598 m of climbing, its elevation profile and a photo of a lake below mountains.",
+  "projects.waymark.shots.entity.caption": "A saved vindskydd with facilities, photos and notes.",
+  "projects.waymark.shots.entity.alt":
+    "Waymark showing Sierre vindskydd, with icons for firewood and a toilet, a photo of the shelter and fire pit, and a note.",
+  "projects.waymark.shots.qr.caption": "Share any route or spot with a QR code.",
+  "projects.waymark.shots.qr.alt": "Waymark showing a QR code for sharing the Nikka–Vakko route.",
+  "projects.waymark.shots.filter.caption": "Filter saved routes by distance and favourites.",
+  "projects.waymark.shots.filter.alt":
+    "Waymark's filter menu listing three routes with their distance and climb, and counts of saved places by type.",
 
   // Project: Five Cut
   "projects.fivecut.status": "Now available on Google Play",
@@ -314,15 +326,28 @@ const sv: Record<UIKey, string> = {
   "projects.waymark.desc1": `Waymark är en vandringsapp för Sverige där du planerar och sparar dina turer. Lägg till rutter, stugor, vindskydd, lägerplatser och fiskeplatser, och ha dem med dig offline, med kartor som fungerar utan täckning.`,
   "projects.waymark.desc2": `Appen är byggd med Kotlin och Jetpack Compose, med Supabase och PostGIS för konton och geodata, och Room för offlinelagring i telefonen. MapLibre driver kartorna med kartplattor från Lantmäteriet, och Resend sköter e-posten.`,
   "projects.waymark.point1": `Få exakta höjdprofiler och avståndsberäkningar för dina vandringar.`,
-  "projects.waymark.point2": "Lägg till information på dina sparade platser, som namn, beskrivningar, foton och anteckningar.",
+  "projects.waymark.point2":
+    "Lägg till information på dina sparade platser, som namn, beskrivningar, foton och anteckningar.",
   "projects.waymark.point3": "Spara och dela dina favoritplatser och vandringar med QR-kod.",
-  "projects.waymark.point4":
-    "Importera eller exportera rutter som GPX-filer.",
+  "projects.waymark.point4": "Importera eller exportera rutter som GPX-filer.",
   "projects.waymark.point5":
     "MVVM-arkitektur med ViewModels som kan enhetstestas utan en riktig databas.",
   "projects.waymark.point6":
     "Byggd som mitt examensarbete, med tester i JUnit och Mockito och CI via GitHub Actions.",
-    
+  "projects.waymark.shots.label": "Skärmbilder från Waymark",
+  "projects.waymark.shots.route.caption": "Höjdprofil, sträcka och foton för en rutt.",
+  "projects.waymark.shots.route.alt":
+    "Waymark som visar rutten Saltoluokta–Kvikkjokk, 71,2 km med 1 598 m stigning, dess höjdprofil och ett foto av en sjö nedanför fjällen.",
+  "projects.waymark.shots.entity.caption":
+    "Ett sparat vindskydd med faciliteter, foton och anteckningar.",
+  "projects.waymark.shots.entity.alt":
+    "Waymark som visar Sierre vindskydd, med ikoner för ved och dass, ett foto av vindskyddet och eldstaden samt en anteckning.",
+  "projects.waymark.shots.qr.caption": "Dela rutter och platser med en QR-kod.",
+  "projects.waymark.shots.qr.alt": "Waymark som visar en QR-kod för att dela rutten Nikka–Vakko.",
+  "projects.waymark.shots.filter.caption": "Filtrera sparade rutter efter sträcka och favoriter.",
+  "projects.waymark.shots.filter.alt":
+    "Waymarks filtermeny med tre rutter, deras sträcka och stigning, samt antal sparade platser per typ.",
+
   // Project: Five Cut
   "projects.fivecut.status": "Finns nu på Google Play",
   "projects.fivecut.title": "Five Cut",

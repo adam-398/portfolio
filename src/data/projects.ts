@@ -3,6 +3,10 @@ import countedPhoneShot from "../assets/screenshots/stocktake-phone-hero.png";
 import trailWeightHero from "../assets/screenshots/trail-weight-hero.png";
 
 import waymarkHero from "../assets/screenshots/waymark-hero.png";
+import waymarkHike from "../assets/screenshots/waymark-hike.png";
+import waymarkVindskydd from "../assets/screenshots/waymark-vindskydd.png";
+import waymarkQr from "../assets/screenshots/waymark-qr.png";
+import waymarkFilter from "../assets/screenshots/waymark-filter.png";
 
 
 import fiveCutHero from "../assets/screenshots/five-cut-hero.png"
@@ -60,7 +64,13 @@ export const projects = [
     featured: true,
     key: "projects.waymark",
     href: null,
-    images: [waymarkHero]
+    images: [waymarkHero],
+    shots: [
+      { image: waymarkHike, alt: "projects.waymark.shots.route.alt", caption: "projects.waymark.shots.route.caption" },
+      { image: waymarkVindskydd, alt: "projects.waymark.shots.entity.alt", caption: "projects.waymark.shots.entity.caption" },
+      { image: waymarkQr, alt: "projects.waymark.shots.qr.alt", caption: "projects.waymark.shots.qr.caption" },
+      { image: waymarkFilter, alt: "projects.waymark.shots.filter.alt", caption: "projects.waymark.shots.filter.caption" },
+    ],
   },
   {
     id: "norrsken",
