@@ -10,6 +10,9 @@ import countedPhoneShot from "../assets/screenshots/stocktake-phone-hero.png";
 import myPhoto2 from "../assets/my-photo-2.png";
 import { defaultLang, getLangFromUrl, useTranslations } from "../i18n/ui";
 import { projects } from "../data/projects";
+import PhoneFrame from "../components/PhoneFrame.astro";
+import waymarkHero from "../assets/screenshots/waymark-hero.png";
+import waymarkHike from "../assets/screenshots/waymark-hike.png";
 
 const lang = getLangFromUrl(Astro.url);
 const t = useTranslations(lang);
@@ -55,35 +58,77 @@ const base = lang === defaultLang ? "" : `/${lang}`;
             <span class="text-ink-muted">{t("index.featuredproject.title1")}</span>
             <span class="flex items-center gap-2">
               <span class="size-2 bg-accent" aria-hidden="true"></span>
-              {t("index.featuredproject.title2")}
+              {t("projects.waymark.status")}
             </span>
           </p>
 
           <h2 class="font-serif text-5xl leading-tight lg:text-6xl 2xl:text-7xl">
-            {t("index.featuredproject.title3")}
+            {t("projects.waymark.title")}
           </h2>
           <p class="mb-6 font-serif text-2xl italic text-ink-muted lg:text-3xl 2xl:text-4xl">
-            {t("index.featuredproject.subtitle")}
+            {t("projects.waymark.description")}
           </p>
           <p class="mb-8 max-w-md text-lg leading-relaxed text-ink-muted 2xl:max-w-lg 2xl:text-xl">
-            {t("index.featuredproject.description")}
+            {t("projects.waymark.desc1")}
           </p>
           <a
-            href={`${base}/projects/#counted`}
+            href={`${base}/projects/#waymark`}
             class="text-lg underline decoration-accent underline-offset-8 2xl:text-xl"
           >
             {t("index.featuredproject.cta")}
           </a>
         </div>
-        <LaptopWithPhone
-          laptop={countedLaptopShot}
-          laptopAlt={t("projects.counted.laptopAlt")}
-          phone={countedPhoneShot}
-          phoneAlt={t("projects.counted.phoneAlt")}
-        />
+<div class="flex gap-4 lg:gap-6">
+  <PhoneFrame
+    class="w-36 sm:w-48 lg:w-56"
+    image={waymarkHero}
+    alt={t("projects.waymark.alt")}
+  />
+  <PhoneFrame
+    class="w-36 sm:w-48 lg:w-56"
+    image={waymarkHike}
+    alt={t("projects.waymark.shots.route.alt")}
+  />
+</div>
       </div>
     </Container>
   </Section>
+
+  <!-- Counted -->
+<Section>
+  <Container>
+    <div class="grid items-center gap-12 lg:grid-cols-[2fr_3fr]">
+      <div>
+        <p class="mb-6 flex items-center gap-2 text-sm 2xl:text-base">
+          <span class="size-2 bg-accent" aria-hidden="true"></span>
+          {t("projects.counted.status")}
+        </p>
+
+        <h2 class="font-serif text-5xl leading-tight lg:text-6xl 2xl:text-7xl">
+          {t("projects.counted.title")}
+        </h2>
+        <p class="mb-6 font-serif text-2xl italic text-ink-muted lg:text-3xl 2xl:text-4xl">
+          {t("projects.counted.subtitle")}
+        </p>
+        <p class="mb-8 max-w-md text-lg leading-relaxed text-ink-muted 2xl:max-w-lg 2xl:text-xl">
+          {t("projects.counted.description")}
+        </p>
+        <a
+          href={`${base}/projects/#counted`}
+          class="text-lg underline decoration-accent underline-offset-8 2xl:text-xl"
+        >
+          {t("index.seeProject")}
+        </a>
+      </div>
+      <LaptopWithPhone
+        laptop={countedLaptopShot}
+        laptopAlt={t("projects.counted.laptopAlt")}
+        phone={countedPhoneShot}
+        phoneAlt={t("projects.counted.phoneAlt")}
+      />
+    </div>
+  </Container>
+</Section>
 
   <!-- App overview -->
   <Section>
@@ -93,7 +138,7 @@ const base = lang === defaultLang ? "" : `/${lang}`;
       </h2>
       <div class="grid gap-12 sm:grid-cols-2 lg:grid-cols-2">
 {projects
-  .filter((project) => project.category === "apps")
+  .filter((project) => project.category === "apps" && project.id !== "waymark")
   .map((project) => (
     <AppCard
       name={t(`${project.key}.title`)}

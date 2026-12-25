@@ -164,7 +164,7 @@ const en = {
   // Project: Five Cut
   "projects.fivecut.status": "Now available on Google Play",
   "projects.fivecut.title": "Five Cut",
-  "projects.fivecut.description": "Five-cut method calculator for crosscut sleds.",
+  "projects.fivecut.description": "Five-cut method calculator for woodworking.",
   "projects.fivecut.tech": "Kotlin, Jetpack Compose",
   "projects.fivecut.alt":
     "Five Cut app showing a calculator for the five-cut method to square up a table saw’s crosscut sled.",
