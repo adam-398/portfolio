@@ -23,7 +23,7 @@ const en = {
 
   // ---------- About page ----------
   "about.title": "About",
-  "about.intro1": `I’m a software developer in northern Sweden, open to developer roles in Norrbotten and remotely. I’ve just finished a BSc in Computing and IT with the Open University, and built several mobile apps along the way, two of them live on Google Play. I build native Android apps in Kotlin and Jetpack Compose, and I’m currently building web tools in React and TypeScript.`,
+  "about.intro1": `I’m a software developer in northern Sweden, open to developer roles in Norrbotten and remotely. I’ve just finished a BSc in Computing and IT with the Open University, and built several mobile apps along the way, two of them live on Google Play. I build mobile apps in Kotlin, with Jetpack Compose for Android and Kotlin Multiplatform for sharing code with iOS, and I'm currently building web tools in React and TypeScript.`,
   "about.intro2": `Before software, I spent over ten years in hospitality, from hostels and cafés abroad to seven years running my own café in Cambridge. I relied on software every day there, and saw how much a bad tool costs a small business. That’s why I keep my apps simple, and why most of them work offline.`,
   "about.intro3": `I work in English or Swedish. Away from the keyboard I’m usually in the workshop, building computers, or out in the mountains, where I use Trail Weight and Waymark myself. I also take on the occasional freelance project.`,
 
@@ -122,32 +122,43 @@ const en = {
   "projects.trailweight.status": "Now available on Google Play",
   "projects.trailweight.title": "Trail Weight",
   "projects.trailweight.description": "Track the weight of your hiking gear.",
-  "projects.trailweight.tech": "Kotlin, Jetpack Compose, Room",
+  "projects.trailweight.tech": "Kotlin Multiplatform, Compose Multiplatform, Room",
   "projects.trailweight.alt":
     "Trail Weight app showing a list of hiking gear with weights and a total weight",
   "projects.trailweight.desc1": `Trail Weight helps hikers and ultralight backpackers track the weight of their gear and instantly see what’s dragging them down. Your kit is sorted from heaviest to lightest, with a pie chart showing the weight distribution of each category.`,
-  "projects.trailweight.desc2part1": `The app is built with Kotlin and Jetpack Compose, with a database handled with Room. The code is open source on`,
+  "projects.trailweight.desc2part1": `The app is built with Kotlin Multiplatform and Compose Multiplatform, so the UI, data and logic are shared between Android and iOS, with Room for the local database. The code is open source on`,
   "projects.trailweight.desc2part2": `.`,
   "projects.trailweight.cta": "View on Google Play",
+  "projects.trailweight.point1":
+    "Build a gear list for each trip and see the total weight update as you add items.",
+  "projects.trailweight.point2":
+    "Share a whole gear list as one short text, or import your lists from LighterPack.",
+  "projects.trailweight.point3":
+    "Works fully offline with no account: everything is stored on the phone.",
+  "projects.trailweight.point4":
+    "Imports are saved in a single database transaction, and unit tests run on every push through GitHub Actions.",
 
   // Project: Waymark
   "projects.waymark.status": "Coming early 2027",
   "projects.waymark.title": "Waymark",
   "projects.waymark.description": "Plan and navigate your adventures.",
-  "projects.waymark.tech": "Kotlin, Jetpack Compose, Supabase, MapLibre, Room",
+  "projects.waymark.tech": "Kotlin, Jetpack Compose, Supabase, PostGIS, MapLibre, Room",
   "projects.waymark.alt":
     "Waymark showing a topographic map of the Sarek area with a hiking route and saved pins.",
   "projects.waymark.desc1": `Waymark is a Sweden-focused hiking app for planning and saving your trips. Add routes, cabins (stugor), wind shelters (vindskydd), camping spots and fishing locations, and keep them with you offline, with maps that work without signal.`,
   "projects.waymark.desc2": `It’s built with Kotlin and Jetpack Compose, with Supabase and PostGIS for accounts and geospatial data, and Room for offline storage on the phone. MapLibre powers the maps, using tiles from Lantmäteriet, and Resend handles email.`,
-  "projects.waymark.point1": `Get accurate elevation profiles and distance calculations for your hikes.`,
+  "projects.waymark.point1":
+    "Plan routes that follow real trails with OpenRouteService, with elevation profiles and total climb from OpenTopoData.",
   "projects.waymark.point2":
-    "Assign attributes to your saved locations, like names, descriptions, photos and notes.",
+    "Assign attributes to your locations, like names, descriptions, photos and notes.",
   "projects.waymark.point3": "Save and share your favourite locations and hikes via QR code.",
   "projects.waymark.point4": "Import or export routes as GPX files.",
   "projects.waymark.point5":
     "MVVM architecture, with ViewModels that can be unit tested without a real database.",
   "projects.waymark.point6":
     "Built as my final-year dissertation project, with JUnit and Mockito tests and CI through GitHub Actions.",
+  "projects.waymark.point7":
+    "Field-tested on Kungsleden, then refined through a usability study with timed tasks and a questionnaire.",
   "projects.waymark.shots.label": "Waymark screenshots",
   "projects.waymark.shots.route.caption": "Elevation profile, distance and photos for a route.",
   "projects.waymark.shots.route.alt":
@@ -157,20 +168,29 @@ const en = {
     "Waymark showing Sierre vindskydd, with icons for firewood and a toilet, a photo of the shelter and fire pit, and a note.",
   "projects.waymark.shots.qr.caption": "Share any route or spot with a QR code.",
   "projects.waymark.shots.qr.alt": "Waymark showing a QR code for sharing the Nikka–Vakko route.",
-  "projects.waymark.shots.filter.caption": "Filter saved routes by distance and favourites.",
+  "projects.waymark.shots.filter.caption":
+    "Filter routes and places by distance, favourites and facilities.",
   "projects.waymark.shots.filter.alt":
-    "Waymark's filter menu listing three routes with their distance and climb, and counts of saved places by type.",
+    "Waymark's filter menu listing three routes with their distance and climb, and camping spots filtered by sauna, firewood and toilet.",
 
   // Project: Five Cut
   "projects.fivecut.status": "Now available on Google Play",
   "projects.fivecut.title": "Five Cut",
   "projects.fivecut.description": "Five-cut method calculator for woodworking.",
-  "projects.fivecut.tech": "Kotlin, Jetpack Compose",
+  "projects.fivecut.tech": "Kotlin Multiplatform, Compose Multiplatform",
   "projects.fivecut.alt":
     "Five Cut app showing a calculator for the five-cut method to square up a table saw’s crosscut sled.",
   "projects.fivecut.desc1": `Not all apps are complex, and some solve a single problem. Five Cut works out exactly how far to adjust your crosscut sled’s fence using the five-cut method. It’s a small app, but it saves time, solves a real problem, and handles quick imperial to metric conversions too.`,
-  "projects.fivecut.desc2part1": `The app is built with Kotlin and Jetpack Compose, and the code is open source on`,
+  "projects.fivecut.desc2part1": `The app is built with Kotlin Multiplatform and Compose Multiplatform, with the calculations in shared code for Android and iOS. The code is open source on`,
   "projects.fivecut.desc2part2": `.`,
+  "projects.fivecut.cta": "View on Google Play",
+  "projects.fivecut.point1":
+    "Guides you through the five cuts, then tells you how far to move the fence and in which direction, or that it’s already square.",
+  "projects.fivecut.point2":
+    'The converter accepts decimals and fractions like 1 3/4, and shows inches to the nearest 1/32".',
+  "projects.fivecut.point3": "Remembers which side your sled’s pivot is on between uses.",
+  "projects.fivecut.point4":
+    "All the calculations are pure functions with 41 unit tests, run on every push through GitHub Actions.",
 
   // Project: Norrsken
   "projects.norrsken.status": "Coming soon to Google Play",
@@ -208,10 +228,10 @@ const sv: Record<UIKey, string> = {
 
   // ---------- About page ----------
   "about.title": "Om mig",
-  "about.intro1": `Jag är mjukvaruutvecklare i norra Sverige och öppen för utvecklarroller i Norrbotten och på distans. Jag har precis avslutat en kandidatexamen i Computing and IT vid Open University och har byggt flera mobilappar längs vägen, varav två finns på Google Play. Jag bygger native Android-appar i Kotlin och Jetpack Compose, och just nu bygger jag webbverktyg i React och TypeScript.`,
+  "about.intro1": `Jag är mjukvaruutvecklare i norra Sverige och öppen för utvecklarroller i Norrbotten och på distans. Jag har precis avslutat en kandidatexamen i Computing and IT vid Open University och har byggt flera mobilappar längs vägen, varav två finns på Google Play. Jag bygger mobilappar i Kotlin, med Jetpack Compose för Android och Kotlin Multiplatform för att dela kod med iOS, och just nu bygger jag webbverktyg i React och TypeScript.`,
   "about.intro2": `Innan jag började med programmering arbetade jag i över tio år inom besöksnäringen, från vandrarhem och kaféer utomlands till sju år med mitt eget kafé i Cambridge. Där var jag beroende av mjukvara varje dag och såg hur mycket ett dåligt verktyg kostar ett litet företag. Därför håller jag mina appar enkla, och därför fungerar de flesta av dem offline.`,
   "about.intro3": `Jag arbetar på svenska eller engelska. När jag inte sitter vid tangentbordet är jag oftast i verkstaden, bygger datorer eller är ute i fjällen, där jag själv använder Trail Weight och Waymark. Jag tar även emot enstaka frilansuppdrag.`,
-  
+
   // About: skills
   "about.skills.title": "Kompetens",
   "about.skills.languages": "Språk",
@@ -308,32 +328,42 @@ const sv: Record<UIKey, string> = {
   "projects.trailweight.status": "Finns nu på Google Play",
   "projects.trailweight.title": "Trail Weight",
   "projects.trailweight.description": "Håll koll på vikten på din vandringsutrustning.",
-  "projects.trailweight.tech": "Kotlin, Jetpack Compose, Room",
+  "projects.trailweight.tech": "Kotlin Multiplatform, Compose Multiplatform, Room",
   "projects.trailweight.alt":
-    "Trail Weight-appen som visar en lista över vandringsutrustning med vikter och totalvikt",
-  "projects.trailweight.desc1": `Trail Weight hjälper vandrare och ultralättvandrare att hålla koll på vikten på sin utrustning och direkt se vad som tynger mest. Packningen sorteras från tyngst till lättast, med ett cirkeldiagram som visar viktfördelningen per kategori.`,
-  "projects.trailweight.desc2part1": `Appen är byggd med Kotlin och Jetpack Compose, med databas via Room. Koden är öppen källkod på`,
+    "Trail Weight som visar en lista med vandringsutrustning, varje saks vikt och totalvikten",
+  "projects.trailweight.desc1": `Trail Weight hjälper vandrare och ultralätta fjällvandrare att hålla koll på vikten på sin utrustning och direkt se vad som tynger ner dem. Packningen sorteras från tyngst till lättast, och ett cirkeldiagram visar hur vikten fördelas mellan kategorierna.`,
+  "projects.trailweight.desc2part1": `Appen är byggd med Kotlin Multiplatform och Compose Multiplatform, så gränssnitt, data och logik delas mellan Android och iOS, med Room som lokal databas. Koden är öppen källkod på`,
   "projects.trailweight.desc2part2": `.`,
   "projects.trailweight.cta": "Visa på Google Play",
+  "projects.trailweight.point1":
+    "Skapa en packlista för varje tur och se totalvikten uppdateras när du lägger till saker.",
+  "projects.trailweight.point2":
+    "Dela en hel packlista som en kort text, eller importera dina listor från LighterPack.",
+  "projects.trailweight.point3": "Fungerar helt offline utan konto: allt sparas i telefonen.",
+  "projects.trailweight.point4":
+    "Importer sparas i en enda databastransaktion, och enhetstester körs vid varje push via GitHub Actions.",
 
   // Project: Waymark
   "projects.waymark.status": "Kommer i början av 2027",
   "projects.waymark.title": "Waymark",
   "projects.waymark.description": "Planera dina äventyr och hitta rätt.",
-  "projects.waymark.tech": "Kotlin, Jetpack Compose, Supabase, MapLibre, Room",
+  "projects.waymark.tech": "Kotlin, Jetpack Compose, Supabase, PostGIS, MapLibre, Room",
   "projects.waymark.alt":
     "Waymark som visar en topografisk karta över Sarek med en vandringsrutt och sparade platser.",
   "projects.waymark.desc1": `Waymark är en vandringsapp för Sverige där du planerar och sparar dina turer. Lägg till rutter, stugor, vindskydd, lägerplatser och fiskeplatser, och ha dem med dig offline, med kartor som fungerar utan täckning.`,
   "projects.waymark.desc2": `Appen är byggd med Kotlin och Jetpack Compose, med Supabase och PostGIS för konton och geodata, och Room för offlinelagring i telefonen. MapLibre driver kartorna med kartplattor från Lantmäteriet, och Resend sköter e-posten.`,
-  "projects.waymark.point1": `Få exakta höjdprofiler och avståndsberäkningar för dina vandringar.`,
+  "projects.waymark.point1":
+    "Planera rutter som följer riktiga leder med OpenRouteService, med höjdprofiler och total stigning från OpenTopoData.",
   "projects.waymark.point2":
-    "Lägg till information på dina sparade platser, som namn, beskrivningar, foton och anteckningar.",
+    "Lägg till information på dina platser, som namn, beskrivningar, foton och anteckningar.",
   "projects.waymark.point3": "Spara och dela dina favoritplatser och vandringar med QR-kod.",
   "projects.waymark.point4": "Importera eller exportera rutter som GPX-filer.",
   "projects.waymark.point5":
     "MVVM-arkitektur med ViewModels som kan enhetstestas utan en riktig databas.",
   "projects.waymark.point6":
     "Byggd som mitt examensarbete, med tester i JUnit och Mockito och CI via GitHub Actions.",
+  "projects.waymark.point7":
+    "Fälttestad på Kungsleden och sedan förbättrad genom en användbarhetsstudie med tidtagna uppgifter och en enkät.",
   "projects.waymark.shots.label": "Skärmbilder från Waymark",
   "projects.waymark.shots.route.caption": "Höjdprofil, sträcka och foton för en rutt.",
   "projects.waymark.shots.route.alt":
@@ -344,20 +374,30 @@ const sv: Record<UIKey, string> = {
     "Waymark som visar Sierre vindskydd, med ikoner för ved och dass, ett foto av vindskyddet och eldstaden samt en anteckning.",
   "projects.waymark.shots.qr.caption": "Dela rutter och platser med en QR-kod.",
   "projects.waymark.shots.qr.alt": "Waymark som visar en QR-kod för att dela rutten Nikka–Vakko.",
-  "projects.waymark.shots.filter.caption": "Filtrera sparade rutter efter sträcka och favoriter.",
+  "projects.waymark.shots.filter.caption":
+    "Filtrera rutter och platser efter sträcka, favoriter och faciliteter.",
   "projects.waymark.shots.filter.alt":
-    "Waymarks filtermeny med tre rutter, deras sträcka och stigning, samt antal sparade platser per typ.",
+    "Waymarks filtermeny med tre rutter, deras sträcka och stigning, samt lägerplatser som kan filtreras efter bastu, ved och dass.",
 
   // Project: Five Cut
   "projects.fivecut.status": "Finns nu på Google Play",
   "projects.fivecut.title": "Five Cut",
-  "projects.fivecut.description": "Kalkylator för femsnittsmetoden för kapslädar.",
-  "projects.fivecut.tech": "Kotlin, Jetpack Compose",
+  "projects.fivecut.description": "Kalkylator för femsnittsmetoden inom träarbete.",
+  "projects.fivecut.tech": "Kotlin Multiplatform, Compose Multiplatform",
   "projects.fivecut.alt":
-    "Five Cut-appen som visar en kalkylator för femsnittsmetoden för att justera en kapsläde till bordsågen.",
-  "projects.fivecut.desc1": `Alla appar är inte komplexa, och vissa löser ett enda problem. Five Cut räknar ut exakt hur mycket du behöver justera kapslädens anhåll med femsnittsmetoden. Det är en liten app, men den sparar tid, löser ett verkligt problem och sköter dessutom snabba omvandlingar mellan tum och millimeter.`,
-  "projects.fivecut.desc2part1": `Appen är byggd med Kotlin och Jetpack Compose, och koden är öppen källkod på`,
+    "Five Cut som visar en kalkylator för femsnittsmetoden, för att få en bordsågs kapsläde helt vinkelrät.",
+  "projects.fivecut.desc1": `Alla appar behöver inte vara komplexa, och vissa löser ett enda problem. Five Cut räknar ut exakt hur mycket anslaget på din kapsläde behöver justeras med femsnittsmetoden. Det är en liten app, men den sparar tid, löser ett verkligt problem och omvandlar snabbt mellan tum och millimeter.`,
+  "projects.fivecut.desc2part1": `Appen är byggd med Kotlin Multiplatform och Compose Multiplatform, med beräkningarna i delad kod för Android och iOS. Koden är öppen källkod på`,
   "projects.fivecut.desc2part2": `.`,
+  "projects.fivecut.cta": "Visa på Google Play",
+  "projects.fivecut.point1":
+    "Guidar dig genom de fem snitten och visar sedan hur långt och åt vilket håll anslaget ska flyttas, eller att det redan är vinkelrätt.",
+  "projects.fivecut.point2":
+    'Omvandlaren klarar både decimaltal och bråk som 1 3/4, och visar tum till närmaste 1/32".',
+  "projects.fivecut.point3":
+    "Kommer ihåg vilken sida kapslädens vridpunkt sitter på mellan användningarna.",
+  "projects.fivecut.point4":
+    "Alla beräkningar är rena funktioner med 41 enhetstester som körs vid varje push via GitHub Actions.",
 
   // Project: Norrsken
   "projects.norrsken.status": "Kommer snart till Google Play",
